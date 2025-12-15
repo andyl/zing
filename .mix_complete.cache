@@ -1,0 +1,134 @@
+app.config	Configures all registered apps
+app.start	Starts all registered apps
+app.tree	Prints the application tree
+archive	Lists installed archives
+archive.build	Archives this project into a .ez file
+archive.install	Installs an archive locally
+archive.uninstall	Uninstalls archives
+ash	Prints Ash help information
+ash.codegen	Runs all codegen tasks for any extension on any resource/domain in your application.
+ash.extend	Adds an extension or extensions to the given domain/resource
+ash.gen.base_resource	Generates a base resource. This is a module that you can use instead of `Ash.Resource`, for consistency.
+ash.gen.change	Generates a custom change module.
+ash.gen.custom_expression	Generates a custom expression module.
+ash.gen.domain	Generates an Ash.Domain
+ash.gen.enum	Generates an Ash.Type.Enum
+ash.gen.preparation	Generates a custom preparation module.
+ash.gen.resource	Generate and configure an Ash.Resource.
+ash.gen.validation	Generates a custom validation module.
+ash.generate_livebook	Generates a Livebook for each Ash domain
+ash.generate_policy_charts	Generates a Mermaid Flow Chart for a given resource's policies.
+ash.generate_resource_diagrams	Generates Mermaid Resource Diagrams for each Ash domain
+ash.install	Installs Ash into a project. Should be called with `mix igniter.install ash`
+ash.migrate	Runs all migration tasks for any extension on any resource/domain in your application.
+ash.patch.extend	Adds an extension or extensions to the given domain/resource
+ash.reset	Runs all tear down & setup tasks for any extension on any resource/domain in your application.
+ash.rollback	Runs all rollback tasks for any extension on any resource/domain in your application.
+ash.setup	Runs all setup tasks for any extension on any resource/domain in your application.
+ash.tear_down	Runs all tear_down tasks for any extension on any resource/domain in your application.
+clean	Deletes generated application files
+cmd	Executes the given command
+compile	Compiles source files
+complete	Cache tab completions for mix
+complete.bash	Output bash completion source for mix
+complete.zsh	Output zsh completion source for mix
+deps	Lists dependencies and their status
+deps.clean	Deletes the given dependencies' files
+deps.compile	Compiles dependencies
+deps.get	Fetches unavailable and out of date dependencies
+deps.tree	Prints the dependency tree
+deps.unlock	Unlocks the given dependencies
+deps.update	Updates the given dependencies
+do	Executes the tasks separated by plus
+ecto	Prints Ecto help information
+ecto.create	Creates the repository storage
+ecto.drop	Drops the repository storage
+ecto.gen.repo	Generates a new repository
+escript	Lists installed escripts
+escript.build	Builds an escript for the project
+escript.install	Installs an escript locally
+escript.uninstall	Uninstalls escripts
+eval	Evaluates the given code
+format	Formats the given files/patterns
+git_ops.check_message	Check if a file's content follows the Conventional Commits spec
+git_ops.install	Installs GitOps into a project.
+git_ops.message_hook	Enables automatic check if git commit message follows Conventional Commits spec
+git_ops.project_info	Return information about the project.
+git_ops.release	Parses the commit log and writes any updates to the changelog
+help	Prints help information for tasks, aliases, modules, and applications
+hex	Prints Hex help information
+hex.audit	Shows retired Hex deps for the current project
+hex.build	Builds a new package version locally
+hex.config	Reads, updates or deletes local Hex config
+hex.docs	Fetches or opens documentation of a package
+hex.info	Prints Hex information
+hex.organization	Manages Hex.pm organizations
+hex.outdated	Shows outdated Hex deps for the current project
+hex.owner	Manages Hex package ownership
+hex.package	Fetches or diffs packages
+hex.publish	Publishes a new package version
+hex.registry	Manages local Hex registries
+hex.repo	Manages Hex repositories
+hex.retire	Retires a package version
+hex.search	Open and perform searches
+hex.sponsor	Show Hex packages accepting sponsorships
+hex.user	Manages your Hex user account
+igniter.add	Adds the provided deps to `mix.exs`
+igniter.add_extension	Adds an extension to your `.igniter.exs` configuration file.
+igniter.apply_upgrades	Applies the upgrade scripts for the list of package version changes provided.
+igniter.gen.task	Generates a new igniter task
+igniter.init_library	Set up a library to use Igniter. Adds the optional dependency and an install task.
+igniter.install	Install a package or packages, and run any associated installers.
+igniter.move_files	Moves any relevant files to their 'correct' location.
+igniter.new	Creates a new Igniter application
+igniter.refactor.rename_function	Rename functions across a project with automatic reference updates.
+igniter.refactor.unless_to_if_not	Rewrites occurrences of `unless x` to `if !x` across the project.
+igniter.remove	Removes the provided deps from `mix.exs`
+igniter.setup	Creates or updates a .igniter.exs file, used to configure Igniter for end user's preferences.
+igniter.update_gettext	Applies changes to resolve a warning introduced in gettext 0.26.0
+igniter.upgrade	Fetch and upgrade dependencies. A drop in replacement for `mix deps.update` that also runs upgrade tasks.
+loadconfig	Loads and persists the given configuration
+local	Lists tasks installed locally via archives
+local.hex	Installs Hex locally
+local.igniter	Updates the Igniter project generator locally
+local.phx	Updates the Phoenix project generator locally
+local.rebar	Installs Rebar locally
+new	Creates a new Elixir project
+nimble_parsec.compile	Compiles a parser and injects its content into the parser file
+phx.new	Creates a new Phoenix v1.8.2 application
+phx.new.ecto	Creates a new Ecto project within an umbrella project
+phx.new.web	Creates a new Phoenix web project within an umbrella project
+profile.cprof	Profiles the given file or expression with cprof
+profile.eprof	Profiles the given file or expression with eprof
+profile.fprof	Profiles the given file or expression with fprof
+profile.tprof	Profiles the given file or expression with tprof
+reactor.install	Installs Reactor into a project.
+reactor.mermaid	Generate Mermaid diagrams from Reactor modules
+reactor.run	Run a Reactor from the command line
+release	Assembles a self-contained release
+release.init	Generates sample files for releases
+run	Runs the current application
+spark.cheat_sheets	Creates cheat sheets for each Extension provided. Useful for CI with `--check` flag.
+spark.cheat_sheets_in_search	Includes generated cheat sheets in the search bar
+spark.formatter	Manages a variable called `spark_locals_without_parens` in the .formatter.exs from a list of DSL extensions.
+spark.install	Installs spark by adding the `Spark.Formatter` plugin, and providing a basic configuration for it in `config.exs`.
+spark.replace_doc_links	Replaces any spark dsl specific doc links with text appropriate for hex docs.
+tableau.new	Generate a new Tableau website
+tableau.site	Find and clone other Tableau websites
+test	Runs a project's tests
+test.coverage	Build report from exported test coverage
+usage_rules.docs	Shows documentation for Elixir modules and functions
+usage_rules.install	Installs usage_rules
+usage_rules.search_docs	Searches hexdocs with human-readable output
+usage_rules.sync	Combine the package rules for the provided packages into the provided file, or list/gather all dependencies.
+xpc.module.cp	Copies a module from catalog with name transformation
+xpc.module.ls	Lists all modules in a repository
+xpc.module.open	Opens a module file in the configured editor
+xpc.repo.add	Adds a repository to the catalog
+xpc.repo.ls	Lists all repositories in the catalog
+xpc.repo.open	Opens a repository in the configured editor
+xpc.repo.rm	Removes a repository from the catalog
+xpc.section.cp	Copies a section from one module to another
+xpc.section.ls	Lists all sections in a repository
+xpc.section.open	Opens a section in the configured editor at the specific line
+xref	Prints cross reference information
