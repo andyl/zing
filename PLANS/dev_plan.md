@@ -5,8 +5,8 @@
 This is a project to build a series of demo apps.  The objective is to build
 TUI (Text UI) apps with Elixir using the TermUI Framework.  
 
-TermUI Documentation: https://hexdocs.pm/term_ui/readme.html 
-TermUI Source Repo: https://github.com/pcharbon70/term_ui
+- TermUI Documentation: https://hexdocs.pm/term_ui/readme.html 
+- TermUI Source Repo: https://github.com/pcharbon70/term_ui
 
 TermUI Usage Rules can be found in Rules.md and by reading RULES/term_ui.md
 
@@ -15,7 +15,7 @@ This is a learning exercise to see how these frameworks work with Claude.
 ## Launching the Demo Apps 
 
 We will build a series of demo apps, each with an appname.  Each demo app should be
-launched from  a mix task (eg mix zing.launch.<appname>).
+launched from  a mix task (eg mix zing.launch.APPNAME).
 
 ## Development Plan 
 
