@@ -1,6 +1,6 @@
 # Zing
 
-This is a throwaway app to experiment building TermUI apps with Claude.
+This is a throwaway to experiment building TermUI apps with Claude.
 
 There are three sub-apps:
 1. Hello World 
